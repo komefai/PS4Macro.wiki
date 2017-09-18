@@ -22,7 +22,7 @@ public class Script : ScriptBase
         Config.LoopDelay = 800;
     }
 
-    // Called when user pressed play
+    // Called when the user pressed play
     public override void Start()
     {
         base.Start();
