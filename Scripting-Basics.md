@@ -39,4 +39,4 @@ public class Script : ScriptBase
 <a name="tutorial-video"></a>
 ### Tutorial Video
 
-[![Introduction to Scripting in PS4 Macro](https://img.youtube.com/vi/daCb97rbimA/0.jpg)](https://youtu.be/daCb97rbimA "Introduction to Scripting in PS4 Macro")
+[![Introduction to Scripting in PS4 Macro](https://img.youtube.com/vi/daCb97rbimA/0.jpg)](https://youtu.be/daCb97rbimA "How To Create A PS4 Bot In C# - Part 3 | Scripting in PS4 Macro")
