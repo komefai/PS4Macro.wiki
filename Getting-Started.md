@@ -15,13 +15,16 @@ public class Script : ScriptBase
     public Script()
     {
         Config.Name = "Example Script";
+        Config.LoopDelay = 800;
     }
 
+    // Called when user pressed play
     public override void Start()
     {
         base.Start();
     }
 
+    // Called every interval set by LoopDelay
     public override void Update()
     {
         base.Update();
