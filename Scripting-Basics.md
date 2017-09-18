@@ -1,5 +1,6 @@
 ### Contents
 1. [Setup Project](#setup)
+2. [Tutorial Video](#tutorial-video)
 
 <a name="setup"></a>
 ### Setup Project
@@ -35,3 +36,7 @@ public class Script : ScriptBase
     }
 }
 ```
+<a name="tutorial-video"></a>
+### Tutorial Video
+
+[![Introduction to Scripting in PS4 Macro](https://img.youtube.com/vi/daCb97rbimA/0.jpg)](https://youtu.be/daCb97rbimA "Introduction to Scripting in PS4 Macro")
