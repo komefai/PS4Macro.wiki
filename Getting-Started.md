@@ -4,11 +4,13 @@
 <a name="setup"></a>
 ### Setup Project
 
-Create a Class Library project in Visual Studio and add references to PS4MacroAPI.dll (optionally System.Drawing and System.Windows.Forms).
+Create a Class Library project in Visual Studio and add references to PS4MacroAPI.dll. You also need to add references to System.Drawing if you plan to use the included image processing libraries, and references to System.Windows.Forms if your script will include a UI.
 
 ##### Basic script example
 
 ```csharp
+using PS4MacroAPI;
+
 public class Script : ScriptBase
 {
     /* Constructor */
