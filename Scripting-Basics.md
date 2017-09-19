@@ -40,7 +40,7 @@ public class Script : ScriptBase
 <a name="basic-structure"></a>
 ### Basic Structure
 
-The structure of a subclass of [ScriptBase](#) is inspired by [Unity](https://unity3d.com). This abstract class comes with many built-in methods that wraps useful functions that a bot/script might need such as pressing buttons (with timing), taking a screenshot, and basic image processing. See [code examples](#) or the [API docs](#).
+The structure of the abstract class [ScriptBase](#) is inspired by [Unity](https://unity3d.com). The class comes with many built-in methods that wraps useful functions that a bot/script might need such as pressing buttons (with timing), taking a screenshot, and basic image processing. It is also the entry point for PS4 Macro. See [code examples](#) or the [API docs](#).
 
 #### Constructor
 The constructor will be invoked only **once** after the script DLL is loaded from PS4 Macro. Use this for initializing default values especially values in the [Config](#) property.
