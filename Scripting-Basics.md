@@ -40,6 +40,17 @@ public class Script : ScriptBase
 <a name="basic-structure"></a>
 ### Basic Structure
 
+The structure of a subclass of ScriptBase is inspired by [Unity](https://unity3d.com). ScriptBase comes with many built-in methods that wraps useful functions that a bot/script might need such as pressing buttons (with timing), taking a screenshot, and basic image processing. See [code examples](#) or the [API docs](#).
+
+##### Constructor
+The constructor will be invoked only **once** after the script DLL is loaded from PS4 Macro. Use this for initializing default values. If the script includes UI then the main form must be created here and nowhere else.
+
+##### Start()
+`Start()` will be called every time the user pressed play. The method should contain initialization that needs to occur every time the script is started. The best practice is to initialize variables that has to be reset every playback "session".
+
+##### Update()
+`Update()` is called every interval that is set by `Config.LoopDelay` (in milliseconds). This is the main loop of the script and probably where most of the script's implementations will be called from.
+
 <a name="tutorial-video"></a>
 ### Tutorial Video
 
