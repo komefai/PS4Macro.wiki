@@ -45,7 +45,7 @@ The structure of the abstract class [ScriptBase](#) is inspired by [Unity](https
 #### Constructor
 The constructor will be invoked only **once** after the script DLL is loaded from PS4 Macro. Use this for initializing default values especially values in the [Config](#) property.
 
-NOTE: If the script includes UI then the main form must be created here and nowhere else.
+_NOTE: If the script includes UI then the main form must be created here and nowhere else._
 
 #### Start()
 `Start()` will be called every time the user pressed play. The method should contain initialization that needs to occur every time the script is started. The best practice is to initialize variables that has to be reset every playback "session".
