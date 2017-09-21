@@ -8,5 +8,7 @@
 # Docs
 [[Scripting API]]
 
+- [[ScriptBase Class]]
+
 # Other
 [[#]]
