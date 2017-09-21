@@ -33,3 +33,38 @@ public ScriptBase ClearButtons()
 ```
 
 Reset buttons manually.
+
+### Sleep
+
+```csharp
+public ScriptBase Sleep(int timeout, int checkInterval = DEFAULT_SLEEP_CHECK_INTERVAL)
+```
+
+Wait and block execution for an amount of time.
+
+### Suspend
+
+```csharp
+public ScriptBase Suspend(int delay)
+```
+
+Disable Update() for an amount of time.
+
+### PlayMacro
+
+```csharp
+public ScriptBase PlayMacro(List<DualShockState> sequence, int suspendDelay = 0)
+```
+```csharp
+public ScriptBase PlayMacro(string path, int suspendDelay = 0)
+```
+
+Play a macro.
+
+### StopMacro
+
+```csharp
+public ScriptBase StopMacro()
+```
+
+Stop the playing macro.
