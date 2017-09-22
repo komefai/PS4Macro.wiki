@@ -13,7 +13,7 @@
 </Settings>
 ```
 
-4. Start the project as you would with an application project (pressing F5).
+4. Start the project as you would with an application project (pressing F5). Try adding a breakpoint and now it should be triggered.
 
 ---
 
