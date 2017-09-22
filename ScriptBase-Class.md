@@ -1,5 +1,3 @@
-# ScriptBase Class
-
 Provides functionalities for scripting and an entry-point for PS4 Macro
 
 ## Syntax
@@ -8,7 +6,9 @@ Provides functionalities for scripting and an entry-point for PS4 Macro
 public abstract class ScriptBase
 ```
 
-## Methods
+## Basic Methods
+
+These are the frequently used basic methods that will help you get started with scripting quickly. They can be chained together for convenience.
 
 ### Press
 
