@@ -1,14 +1,16 @@
-Provides functionalities for scripting and an entry-point for PS4 Macro
+**ScriptBase** class provides functionalities for scripting and an entry-point for PS4 Macro
 
-## Syntax
+# Syntax
 
 ```csharp
 public abstract class ScriptBase
 ```
 
-## Basic Methods
+# Basic Methods
 
 These are the frequently used basic methods that will help you get started with scripting quickly. They can be chained together for convenience.
+
+---
 
 ### Press
 
@@ -18,6 +20,8 @@ public ScriptBase Press(DualShockState state, int delay = DEFAULT_PRESS_BUTTONS_
 
 Press/hold button combinations for the specified amount of time.
 
+---
+
 ### SetButtons
 
 ```csharp
@@ -25,6 +29,8 @@ public ScriptBase SetButtons(DualShockState state)
 ```
 
 Set buttons manually.
+
+---
 
 ### ClearButtons
 
@@ -34,6 +40,8 @@ public ScriptBase ClearButtons()
 
 Reset buttons manually.
 
+---
+
 ### Sleep
 
 ```csharp
@@ -42,6 +50,8 @@ public ScriptBase Sleep(int timeout, int checkInterval = DEFAULT_SLEEP_CHECK_INT
 
 Wait and block execution for an amount of time.
 
+---
+
 ### Suspend
 
 ```csharp
@@ -49,6 +59,8 @@ public ScriptBase Suspend(int delay)
 ```
 
 Disable Update() for an amount of time.
+
+---
 
 ### PlayMacro
 
@@ -61,6 +73,8 @@ public ScriptBase PlayMacro(string path, int suspendDelay = 0)
 
 Play a macro.
 
+---
+
 ### StopMacro
 
 ```csharp
@@ -68,3 +82,21 @@ public ScriptBase StopMacro()
 ```
 
 Stop the playing macro.
+
+---
+
+---
+
+# Advanced Methods
+
+These are methods for advanced scripting.
+
+---
+
+### CaptureFrame
+
+```csharp
+public Bitmap CaptureFrame()
+```
+
+Take a screenshot of PS4 Remote Play as Bitmap.
