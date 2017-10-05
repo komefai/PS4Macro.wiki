@@ -10,5 +10,9 @@
 
 - [[ScriptBase Class]]
 
+- [[PixelMap Class]]
+
+- [[RectMap Class]]
+
 # Other
 [[Debugging Scripts with Visual Studio]]
