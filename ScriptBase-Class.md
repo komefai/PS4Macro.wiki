@@ -100,3 +100,65 @@ public Bitmap CaptureFrame()
 ```
 
 Take a screenshot of PS4 Remote Play as Bitmap.
+
+### CropFrame
+
+```csharp
+public Bitmap CropFrame(Bitmap frame, Rectangle rect)
+```
+```csharp
+public Bitmap CropFrame(Rectangle rect)
+```
+
+Crop a Bitmap image.
+
+---
+
+### GetPixel
+
+```csharp
+public int GetPixel(Bitmap frame, int x, int y)
+```
+```csharp
+public int GetPixel(int x, int y)
+```
+
+Get a pixel color from an image. Returns color as int (eg. WHITE = 0xFFFFFF = 16777215).
+
+---
+
+### MatchTemplate [Pixel]
+
+```csharp
+public bool MatchTemplate(Bitmap frame, int x, int y, int color, int tolerance = DEFAULT_PIXEL_TOLERANCE)
+```
+```csharp
+public bool MatchTemplate(int x, int y, int color, int tolerance = DEFAULT_PIXEL_TOLERANCE)
+```
+```csharp
+public bool MatchTemplate(Bitmap frame, PixelMap pixel, int tolerance = DEFAULT_PIXEL_TOLERANCE)
+```
+```csharp
+public bool MatchTemplate(PixelMap pixel, int tolerance = DEFAULT_PIXEL_TOLERANCE)
+```
+
+Match a pixel template within an image.
+
+---
+
+### MatchTemplate [Rectangle]
+
+```csharp
+public bool MatchTemplate(Bitmap frame, Rectangle rect, ulong targetHash, double similarity = DEFAULT_RECT_TOLERANCE)
+```
+```csharp
+public bool MatchTemplate(Rectangle rect, ulong targetHash, double similarity = DEFAULT_RECT_TOLERANCE)
+```
+```csharp
+public bool MatchTemplate(Bitmap frame, RectMap rect, double similarity = DEFAULT_RECT_TOLERANCE)
+```
+```csharp
+public bool MatchTemplate(RectMap rect, double similarity = DEFAULT_RECT_TOLERANCE)
+```
+
+Match a rectangle template within an image.
