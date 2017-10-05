@@ -142,7 +142,7 @@ public bool MatchTemplate(Bitmap frame, PixelMap pixel, int tolerance = DEFAULT_
 public bool MatchTemplate(PixelMap pixel, int tolerance = DEFAULT_PIXEL_TOLERANCE)
 ```
 
-Match a pixel template within an image.
+Match a pixel template within an image. Tolerance is how much difference in the RGB space are allowed between the source and the template. For example, 0xFFFFFF (R: 255, G: 255, B: 255) vs 0xFEFFFE (R: 254, G: 255, B: 254) has a difference of 2, so a tolerance of 2 or more will pass the match test.
 
 ---
 
@@ -161,4 +161,4 @@ public bool MatchTemplate(Bitmap frame, RectMap rect, double similarity = DEFAUL
 public bool MatchTemplate(RectMap rect, double similarity = DEFAULT_RECT_TOLERANCE)
 ```
 
-Match a rectangle template within an image.
+Match a rectangle template within an image using [Perceptual Hash](https://github.com/jforshee/ImageHashing). Similarity is a scale from 0.00% to 100.00%.
