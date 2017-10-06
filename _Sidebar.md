@@ -10,6 +10,8 @@
 
 - [[ScriptBase Class]]
 
+- [[Scene Class]]
+
 - [[PixelMap Class]]
 
 - [[RectMap Class]]
