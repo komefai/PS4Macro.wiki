@@ -4,7 +4,7 @@
 
 2. In project properties, go to Debug tab and select `Start external program` as your path to `PS4Macro.exe` in `Start Action`.
 
-3. Create `settings.xml` in the project's output folder (eg. MyScript/bin/Debug/) since PS4 Macro will now use the one next to your DLL instead of the default one next to it.
+3. Create `settings.xml` in the project's output folder (eg. MyScript/bin/Debug/) since PS4 Macro will now use the one next to your DLL instead of the default one next to the exe.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
