@@ -4,12 +4,13 @@
 
 2. In project properties, go to Debug tab and select `Start external program` as your path to `PS4Macro.exe` in `Start Action`.
 
-3. Create `settings.xml` in the project's output folder (eg. MyScript/bin/Debug/) since PS4 Macro will now use the one next to your DLL instead of the default one next to the exe. In settings, set StartupFile to the script DLL for convenience.
+3. Create `settings.xml` in the project's output folder (eg. MyScript/bin/Debug/) since PS4 Macro will now use the one next to your DLL instead of the default one next to the exe. In `settings.xml`, set StartupFile to the script DLL for convenience.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Settings>
   <StartupFile>MyScript.dll</StartupFile>
+  <ShowConsole>true</ShowConsole>
 </Settings>
 ```
 
@@ -19,4 +20,5 @@
 
 ### NOTES
 
-- Instead of using `Console.WriteLine` to print a text to output console, use `System.Diagnostics.Debug.WriteLine` to be able to see the output.
+- Use `Console.WriteLine` to print to the built-in console
+- Use `System.Diagnostics.Debug.WriteLine` to print to "Output" console in Visual Studio.
