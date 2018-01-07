@@ -69,5 +69,3 @@ public static string CreateID(Scene instance, string name)
 ```
 
 Create a unique ID for a scene. Format: $"{instance.Name}_{name}"
-
----
