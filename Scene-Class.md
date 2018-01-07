@@ -42,6 +42,7 @@ class MissionSelect : Scene
         {
             script.Press(new DualShockState() { DPad_Up = true }, 100);
         }
+
         script.Sleep(1000);
         script.Press(new DualShockState() { Cross = true }, 250);
     }
