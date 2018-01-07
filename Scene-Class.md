@@ -101,14 +101,4 @@ Called when the scene is matched.
 public static Scene Search(ScriptBase script)
 ```
 
-Sort by search priority (frequent scenes first).
-
----
-
-### CreateID
-
-```csharp
-public static string CreateID(Scene instance, string name)
-```
-
-Create a unique ID for a scene. Format: $"{instance.Name}_{name}"
+Sort by search priority (frequent scenes first). This method will go through the Script's `Config.Scenes` list in order and call Match() until a match is found.
