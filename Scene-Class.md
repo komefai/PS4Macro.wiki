@@ -38,7 +38,9 @@ class MissionSelect : Scene
 
     public override void OnMatched(ScriptBase script)
     {
-        if (!script.MatchTemplate(ReplaceSelected))
+        var _script = script as MainScript;
+
+        if (_script.ShouldMove && !script.MatchTemplate(ReplaceSelected))
         {
             script.Press(new DualShockState() { DPad_Up = true }, 100);
         }
